@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #202329;
+  margin: 0;
+  font-family: "Noto Sans", sans-serif;
+  color: white;
+}
+
+::selection {
+  color: #ff9800;
+  background: #202329;
+}
